@@ -1,0 +1,35 @@
+{
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi",
+    "success": "Thành công",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "delete": "Xóa",
+    "edit": "Chỉnh sửa",
+    "view": "Xem",
+    "search": "Tìm kiếm"
+  },
+  "themes": {
+    "light": "Sáng",
+    "dark": "Tối",
+    "system": "Hệ thống"
+  },
+  "auth": {
+    "login": "Đăng Nhập",
+    "logout": "Đăng Xuất",
+    "register": "Đăng Ký",
+    "forgotPassword": "Quên Mật Khẩu",
+    "resetPassword": "Đặt Lại Mật Khẩu",
+    "changePassword": "Đổi Mật Khẩu"
+  },
+  "notFound": {
+    "title": "Không Tìm Thấy Trang",
+    "message": "Rất tiếc! Trang bạn đang tìm kiếm không tồn tại hoặc đã bị di chuyển.",
+    "backToHome": "Quay Về Trang Chủ"
+  },
+  "error": {
+    "title": "Đã Xảy Ra Lỗi",
+    "message": "Rất tiếc! Đã xảy ra lỗi trong quá trình xử lý yêu cầu của bạn."
+  }
+}
